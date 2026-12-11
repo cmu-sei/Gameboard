@@ -24,7 +24,7 @@
     <PackageReference Include="ServiceStack.Text" Version="10.0.0" />
     <PackageReference Include="SharpCompress" Version="0.42.0" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="10.0.1" />
-    <PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="10.0.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="11.0.0" />
     <PackageReference Include="TopoMojo.Api.Client" Version="2.3.11" />
     <PackageReference Include="YamlDotNet" Version="18.1.0" />
     <PackageReference Include="Crucible.Common.ServiceDefaults" Version="0.0.2" />
